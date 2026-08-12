@@ -50,7 +50,7 @@ scaler = joblib.load(SCALER_FILE)
 
 @app.route('/')
 def home():
-    return render_template("index.html")
+    return render_template("accident_severity_ui.html")
 
 @app.route('/predict', methods=['POST'])
 def predict():
